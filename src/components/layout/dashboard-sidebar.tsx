@@ -21,8 +21,12 @@ export function DashboardSidebar({ children }: DashboardSidebarProps) {
 
             <Sidebar.Footer>
                 <div className="flex items-center gap-2">
-                    <UserMenu />
-                    <ThemeToggle />
+                    <div className="flex-1 min-w-0">
+                        <UserMenu />
+                    </div>
+                    <div className="shrink-0">
+                        <ThemeToggle />
+                    </div>
                 </div>
             </Sidebar.Footer>
 

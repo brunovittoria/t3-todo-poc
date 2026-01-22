@@ -40,7 +40,7 @@ export function UserMenu() {
     return (
         <DropdownMenu>
             <DropdownMenuTrigger asChild>
-                <Button variant="ghost" className="flex h-auto flex-1 items-center gap-3 px-2 py-2">
+                <Button variant="ghost" className="flex h-auto w-full items-center gap-3 px-2 py-2">
                     <Avatar className="h-8 w-8">
                         <AvatarImage src={user?.image || undefined} alt={user?.name || "Usuário"} />
                         <AvatarFallback className="bg-primary text-primary-foreground text-xs">
