@@ -248,5 +248,3 @@ A aplicação suporta três modos de tema:
 O tema é persistido via cookies e aplicado sem flash durante o carregamento.
 
 ---
-
-Desenvolvido como Code Challenge para demonstrar domínio do T3 Stack com boas práticas de arquitetura e desenvolvimento.
