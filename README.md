@@ -78,7 +78,7 @@ A sidebar utiliza o Composition Pattern para máxima flexibilidade:
 </Sidebar>
 ```
 
-### Hidratação SSR (Diferencial)
+### Hidratação SSR
 
 Utilizamos prefetch no servidor para hidratação automática:
 
